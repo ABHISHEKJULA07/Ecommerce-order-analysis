@@ -1,0 +1,22 @@
+# 📥 Data Import Guide for Olist E-Commerce SQL Project
+
+This guide explains how to import the original CSV files into MySQL after creating the database schema.
+
+---
+
+## 🗂️ Assumptions
+
+- You have already created the database: `ecommerce_orders`
+- You have executed the `ecommerce_orders_schema.sql` file to create all 9 tables
+- You have all 9 CSV files downloaded from the [Olist Kaggle dataset](https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce)
+
+---
+
+## 📌 Step-by-Step Instructions
+
+1. ✅ Open MySQL Workbench and connect to your MySQL Server.
+
+2. ✅ Select your working database:
+
+```sql
+USE ecommerce_orders;
